@@ -9,6 +9,5 @@ This gem mainly provides brute-force protection by throttling attempts for a spe
 1. Throttling
 2. Configuration
 3. Global Callbacks
-4. Objects
-    * [Result](https://github.com/catawiki/rate-limit/wiki/Result-Object)
-    * Errors
+4. [RateLimit::Result](https://github.com/catawiki/rate-limit/wiki/RateLimit::Result)
+5. Errors
