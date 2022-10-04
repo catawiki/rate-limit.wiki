@@ -1,5 +1,3 @@
-# RateLimit::Result
-
 The result object has the following attributes
 
 | attribute/method | Description                                                    |
